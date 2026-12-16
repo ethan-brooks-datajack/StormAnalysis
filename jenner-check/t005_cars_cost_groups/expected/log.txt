@@ -1,0 +1,29 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          data under40 over40;
+4              set sashelp.cars;
+5          	keep Make Model MSRP Cost_Group;
+6              if MSRP<20000 then do;
+7                 Cost_Group=1;
+8                 output under40;
+9              end;
+10             else if MSRP<40000 then do;
+11                Cost_Group=2;
+12                output under40;
+13             end;
+14             else do;
+15                Cost_Group=3;
+16                output over40;
+17             end;
+18         run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 100 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.UNDER40 has 88 observations and 4 variables.
+NOTE: The data set WORK.OVER40 has 12 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+

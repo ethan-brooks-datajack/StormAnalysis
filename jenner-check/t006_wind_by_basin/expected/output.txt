@@ -1,0 +1,20 @@
+                                                   The Jenner System            14:38 Wednesday, December 16, 2026     1
+
+                                                  The MEANS Procedure
+
+                                            Analysis Variable : MaxWindMPH
+
+                                             N
+                         BasinName         Obs            Mean          Median         Maximum
+                         ---------------------------------------------------------------------
+                         North Atlantic      6      82.5000000      82.5000000     120.0000000
+
+                         North Indian        6      88.5000000      96.0000000     146.0000000
+
+                         South Indian        6     105.5000000     105.5000000     148.0000000
+
+                         South Pacific       6      91.5000000      91.5000000     129.0000000
+
+                         West Pacific        6      94.5000000      87.0000000     147.0000000
+                         ---------------------------------------------------------------------
+

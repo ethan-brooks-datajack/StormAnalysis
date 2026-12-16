@@ -1,0 +1,38 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          %let CarType=Wagon;
+4
+5          proc print data=sashelp.cars;
+6          	where Type="&CarType";
+7          	var Type Make Model MSRP;
+8          run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 30 observations read from the data set SASHELP.CARS.
+      WHERE Type='Wagon';
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+9
+10         proc means data=sashelp.cars;
+11         	where Type="&CarType";
+12         	var MSRP MPG_Highway;
+13         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+14
+15         proc freq data=sashelp.cars;
+16             where Type="&CarType";
+17         	tables Origin Make;
+18         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

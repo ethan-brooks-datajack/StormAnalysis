@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_twoway_freq_heart",
+  "source_file": "demos/p105d03.sas",
+  "source_blob_sha": "66aa93027a4dbb4f362e268a692b12abed572d89",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "Two-way PROC FREQ on SASHELP.HEART from the demo; no edits."
+}

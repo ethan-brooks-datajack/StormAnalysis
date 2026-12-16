@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_wind_by_basin",
+  "source_file": "activities/p105a07.sas",
+  "source_blob_sha": "58c0ad509b92916faa7a89bac0cb21f6afa5897a",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "PROC MEANS with CLASS and OUTPUT OUT=; autoexec builds a 30-row stand-in for PG1.STORM_FINAL (BasinName, MaxWindMPH)."
+}

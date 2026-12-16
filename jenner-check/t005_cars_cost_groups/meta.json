@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_cars_cost_groups",
+  "source_file": "demos/p104d07.sas",
+  "source_blob_sha": "33372ccb79583a3fa961726123c861bb62d0868f",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "IF-THEN/DO DATA step writing to two output tables from SASHELP.CARS; no edits."
+}

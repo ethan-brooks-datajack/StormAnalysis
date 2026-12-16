@@ -1,0 +1,16 @@
+data under40 over40;
+    set sashelp.cars;
+	keep Make Model MSRP Cost_Group;
+    if MSRP<20000 then do;
+       Cost_Group=1;
+       output under40;
+    end;
+    else if MSRP<40000 then do;
+       Cost_Group=2;
+       output under40;
+    end;
+    else do;
+       Cost_Group=3;
+       output over40;
+    end;
+run;

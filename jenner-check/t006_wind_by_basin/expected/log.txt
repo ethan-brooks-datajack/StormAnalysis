@@ -1,0 +1,44 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* small stand-in for PG1.STORM_FINAL: the two columns the script reads */
+4          libname pg1 ".";
+NOTE: Libref PG1 was successfully assigned as follows:
+      Engine:        PARQUET
+      Physical Name: /tmp/work/r_1bf670e4b0a64e429d589e9a5da2619d
+5          data pg1.storm_final;
+6          	length BasinName $ 14;
+7          	do i=1 to 30;
+8          		select (mod(i,5));
+9          			when (0) BasinName="North Atlantic";
+10         			when (1) BasinName="West Pacific";
+11         			when (2) BasinName="South Pacific";
+12         			when (3) BasinName="North Indian";
+13         			otherwise BasinName="South Indian";
+14         		end;
+15         		MaxWindMPH = 35 + mod(i*37,120);
+16         		output;
+17         	end;
+18         	drop i;
+19         run;
+
+NOTE: The data set PG1.STORM_FINAL has 30 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         proc means data=pg1.storm_final mean median max;
+22         	var MaxWindMPH;
+23         	class BasinName;
+24         	*ways 1;
+25         	output out=wind_stats;
+26         run;
+NOTE: The data set WORK.WIND_STATS has 30 observations and 5 variables.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+27

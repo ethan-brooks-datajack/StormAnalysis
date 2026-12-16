@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_cars_update",
+  "source_file": "activities/p105a04.sas",
+  "source_blob_sha": "e9f1114961914c15d091c1544e3d9a1d860f28e6",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "Whole activity program (DATA step with MEAN() and labels, then MEANS and PRINT); no edits."
+}

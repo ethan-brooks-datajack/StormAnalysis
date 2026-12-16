@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_explore_cars",
+  "source_file": "demos/p103d01.sas",
+  "source_blob_sha": "7854f2ca46b61458d09a4ec96ec2ff65b25cac59",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "PROC PRINT/MEANS/UNIVARIATE/FREQ block on SASHELP.CARS from the demo; no edits."
+}

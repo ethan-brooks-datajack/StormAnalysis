@@ -1,0 +1,122 @@
+                                                   The Jenner System            14:38 Wednesday, December 16, 2026     1
+
+                                      Obs    Make      Model       Type       MSRP
+
+                                        1    Make A    A334 4dr    Sedan     24620
+                                        2    Make A    A764 4dr    Sedan     23010
+                                        3    Make A    A804 4dr    Sedan     32010
+                                        4    Make A    E162 4dr    Sedan     20645
+                                        5    Make A    E592 4dr    Sedan     26255
+                                        6    Make A    G643 2dr    Sports    48970
+                                        7    Make A    G839 SUV    SUV       41670
+                                        8    Make A    K420 4dr    Sedan     29500
+                                        9    Make A    K890 4dr    Sedan     23890
+                                       10    Make A    M471 2dr    Sports    49000
+
+                                                   The Jenner System            14:38 Wednesday, December 16, 2026     2
+
+                                                  The MEANS Procedure
+
+     Variable       Label                         N            Mean         Std Dev         Minimum         Maximum
+     --------------------------------------------------------------------------------------------------------------
+     EngineSize     Engine size (liters)        100       2.8640000       0.6285336       1.9000000       4.8000000
+     Horsepower     Maximum horsepower          100     214.5800000      45.8156561     160.0000000     356.0000000
+     MPG_City       City miles per gallon       100      19.9700000       3.3528369      12.0000000      25.0000000
+     MPG_Highway    Highway miles per gallon    100      27.5000000       4.0214074      17.0000000      33.0000000
+     --------------------------------------------------------------------------------------------------------------
+
+                                                   The Jenner System            14:38 Wednesday, December 16, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                   Variable:  MPG_Highway  (Highway miles per gallon)
+
+                                                        Moments
+
+                            N                         100    Sum Weights                100
+                            Mean                     27.5    Sum Observations          2750
+                            Std Deviation      4.02140736    Variance            16.1717172
+                            Skewness           -0.8083039    Kurtosis            0.21950362
+                            Uncorrected SS          77226    Corrected SS              1601
+                            Coeff Variation    14.6232995    Std Error Mean      0.40214074
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     27.50000     Std Deviation            4.02141
+                                 Median   28.00000     Variance                16.17172
+                                 Mode     27.00000     Range                   16.00000
+                                                       Interquartile Range      4.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  68.38402    Pr > |t|    <.0001
+                                    Sign           M        50    Pr >= |M|   <.0001
+                                    Signed Rank    S      2525    Pr >= |S|   <.0001
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max          33.0
+                                                 99%               33.0
+                                                 95%               33.0
+                                                 90%               32.0
+                                                 75% Q3            30.5
+                                                 50% Median        28.0
+                                                 25% Q1            26.0
+                                                 10%               22.0
+                                                 5%                19.0
+                                                 1%                17.0
+                                                 0% Min            17.0
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                             17       90           33       27
+                                             17       78           33       37
+                                             17       19           33       43
+                                             18       94           33       70
+                                             18       52           33       86
+
+                                                   The Jenner System            14:38 Wednesday, December 16, 2026     4
+
+                                                   The FREQ Procedure
+
+                                                   Region of origin
+
+                                                                 Cumulative    Cumulative
+                              Origin    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              Asia            18       18.00            18        18.00
+                              Europe          34       34.00            52        52.00
+                              USA             48       48.00           100       100.00
+
+                                                     Vehicle type
+
+                                                                 Cumulative    Cumulative
+                              Type      Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              SUV             12       12.00            12        12.00
+                              Sedan           66       66.00            78        78.00
+                              Sports          12       12.00            90        90.00
+                              Truck            2        2.00            92        92.00
+                              Wagon            8        8.00           100       100.00
+
+                                                   Drive train type
+
+                                                                   Cumulative    Cumulative
+                            DriveTrain    Frequency     Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            All                 21       21.00            21        21.00
+                            Front               54       54.00            75        75.00
+                            Rear                25       25.00           100       100.00

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_park_region_usage",
+  "source_file": "practices/p106p02.sas",
+  "source_blob_sha": "8447e9cae67fe229c2320d35b0d0c7abd335365d",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "FREQ, MEANS and SGPLOT on parks usage; autoexec builds a 24-row stand-in for PG1.NP_FINAL (Region, DayVisits, Campers)."
+}

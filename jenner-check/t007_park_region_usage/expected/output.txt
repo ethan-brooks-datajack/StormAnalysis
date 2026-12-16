@@ -1,0 +1,31 @@
+                                        US National Park Regional Usage Summary                                        1
+                                                                                14:38 Wednesday, December 16, 2026
+
+                                                   The FREQ Procedure
+
+                                         Region           Frequency     Percent
+                                         --------------------------------------
+                                         Alaska                  6       25.00
+                                         Intermountain           6       25.00
+                                         Pacific West            6       25.00
+                                         Southeast               6       25.00
+                                        US National Park Regional Usage Summary                                        2
+                                                                                14:38 Wednesday, December 16, 2026
+
+                                                  The MEANS Procedure
+
+                       Region           Variable             Mean          Median         Maximum
+                       --------------------------------------------------------------------------
+                       Alaska           DayVisits           55866           54190           88380
+                                        Campers              2334            2334            3644
+
+                       Intermountain    DayVisits           62109           62109           96299
+                                        Campers              1941            1941            3251
+
+                       Pacific West     DayVisits           70028           70028          104218
+                                        Campers              2072            2072            3382
+
+                       Southeast        DayVisits           62947           62109          107109
+                                        Campers              2203            2203            3513
+                       --------------------------------------------------------------------------
+

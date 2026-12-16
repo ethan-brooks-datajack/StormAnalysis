@@ -1,0 +1,13 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          title "Blood Pressure by Cholesterol Status";
+4          proc freq data=sashelp.heart;
+5          	tables BP_Status*Chol_Status;
+6          run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+7          title;

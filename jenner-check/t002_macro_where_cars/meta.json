@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_macro_where_cars",
+  "source_file": "demos/p103d03.sas",
+  "source_blob_sha": "d775319955302531e5e2a711b06ca1752649d412",
+  "source_commit": "462aff059ded7cd96f38a6f591b7ba156bb483c2",
+  "notes": "%LET CarType with WHERE filters on SASHELP.CARS (first half of the demo); no edits."
+}
